@@ -1,0 +1,8 @@
+name = "roshni-thapa"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "roshani-practice-logs"
+database_id = "4863b175-2707-4efa-a3ee-8fb11d5d15e3"

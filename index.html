@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
+    <script src="practice.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -23,6 +24,7 @@
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#certifications">Certifications</a>
+          <a href="#practice">Practice</a>
           <a class="nav-cta" href="Roshani_Thapa_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
         </div>
       </nav>
@@ -159,6 +161,41 @@
             </article>
           </div>
           <p class="cert-footnote">Credentials open in a new tab and are verified by their issuing platforms.</p>
+        </div>
+      </section>
+
+      <section class="practice section" id="practice" aria-labelledby="practice-title">
+        <div class="shell">
+          <div class="section-topline"><div><p class="eyebrow">ONE-ON-ONE, SPOKEN ALOUD</p><h2 id="practice-title">German Voice Practice</h2></div><span class="section-index">04 / PRACTICE</span></div>
+          <p class="practice-lead">A live, two-way voice conversation with an AI German tutor&nbsp;— speak out loud, get spoken replies, and review the transcript afterwards. Password-protected; only I can start a session.</p>
+
+          <form class="practice-gate" id="practice-gate" autocomplete="off">
+            <label for="practice-password">Password</label>
+            <div class="practice-gate-row">
+              <input type="password" id="practice-password" name="password" placeholder="Enter password" required />
+              <button class="button button-primary" type="submit">Unlock</button>
+            </div>
+            <p class="practice-error" id="practice-error" role="alert" hidden></p>
+          </form>
+
+          <div class="practice-app" id="practice-app" hidden>
+            <div class="practice-panel">
+              <div class="practice-controls">
+                <input type="text" id="practice-topic" placeholder="Optional topic — e.g. ordering at a café, a job interview…" maxlength="200" />
+                <div class="practice-buttons">
+                  <button class="button button-primary" type="button" id="practice-start">Start speaking</button>
+                  <button class="button button-stop" type="button" id="practice-stop" hidden>End session</button>
+                </div>
+              </div>
+              <div class="practice-status" id="practice-status"><span class="practice-status-dot" id="practice-status-dot"></span><span id="practice-status-text">Not connected</span><span class="practice-timer" id="practice-timer"></span></div>
+              <div class="practice-transcript" id="practice-transcript" aria-live="polite"></div>
+            </div>
+
+            <div class="practice-history">
+              <div class="practice-history-head"><h3>Past sessions</h3><button class="text-link" type="button" id="practice-refresh">Refresh</button></div>
+              <div class="practice-history-list" id="practice-history-list"><p class="practice-empty">No sessions logged yet.</p></div>
+            </div>
+          </div>
         </div>
       </section>
 
